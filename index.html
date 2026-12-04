@@ -45,7 +45,8 @@ h2{font:700 clamp(34px,6vw,48px)/1.2 'Dancing Script',cursive;color:var(--deep);
 .sub{font:italic 500 19px 'Cormorant Garamond',serif;color:var(--mute);text-align:center;margin:0 auto 40px;max-width:480px}
 .intro{text-align:center}
 .avatar{width:170px;height:170px;border-radius:50%;margin:0 auto 22px;box-shadow:0 0 0 7px var(--paper),0 0 0 9px var(--rose2),0 14px 30px var(--sh);position:relative}
-.ph{display:grid;place-items:center;text-align:center;cursor:pointer;background:var(--rose2) center/cover;color:var(--deep);font-size:12px;line-height:1.4;border:2px dashed var(--rose)}
+.ph{display:grid;place-items:center;text-align:center;cursor:pointer;background:var(--rose2) center/cover;color:var(--deep);font-size:12px;line-height:1.4;border:2px dashed var(--rose);transition:transform .25s}
+.ph:hover{transform:scale(1.03)}
 .ph.has span{display:none}.ph.has{border-style:solid;border-color:var(--paper)}
 .avatar:after{content:'🌸';position:absolute;right:-6px;top:-6px;font-size:34px}
 .chip{display:inline-block;background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:6px 16px;font-size:14px;color:var(--deep);margin-top:6px;box-shadow:0 4px 10px var(--sh)}
@@ -97,6 +98,13 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
 .peek{animation:peek .7s cubic-bezier(.34,1.56,.64,1) both;animation-delay:var(--d)}
 @keyframes peek{from{transform:translateY(40px);opacity:0}}
 .tw{animation:tw 2s ease-in-out infinite}@keyframes tw{50%{opacity:.2;transform:scale(.6)}}
+/* KHUNG HOA XEM ẢNH */
+#pview{position:fixed;inset:0;z-index:95;display:grid;place-items:center;padding:24px;background:#3b1f2acc;backdrop-filter:blur(4px)}
+.pvc{position:relative;background:var(--paper);border:2px solid var(--rose2);border-radius:22px;padding:14px 14px 20px;width:fit-content;max-width:min(86vw,400px);box-shadow:0 22px 60px #0007;text-align:center;animation:bpop .45s cubic-bezier(.34,1.56,.64,1) both}
+#pvimg{display:block;width:auto;max-width:100%;max-height:60svh;border-radius:14px;margin:0 auto;border:1px solid var(--line)}
+#pvcap{font:700 26px 'Dancing Script',cursive;color:var(--deep);margin:14px 8px 0}
+.pv-flowers{position:absolute;inset:0;pointer-events:none;z-index:2}
+#pvx{z-index:5;right:10px;top:10px;background:var(--paper);box-shadow:0 3px 10px #0003}
 :focus-visible{outline:3px solid var(--rose);outline-offset:3px}
 @media(max-width:680px){.grid{grid-template-columns:1fr;max-width:340px;margin:auto}.sec{padding:66px 18px}.pol{width:210px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -118,7 +126,7 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
 
 <main id="main" hidden>
  <section class="sec intro"><div class="in">
-  <label class="avatar ph"><input type="file" accept="image/*" hidden><span>＋<br>ảnh của chị</span></label>
+  <div class="avatar ph" role="button" tabindex="0" aria-label="Xem ảnh của chị"><span>＋<br>ảnh của chị</span></div>
   <h2>Mai chị thi rùii nè!</h2>
   <p class="sub">Em hong làm bài giúp chị được, nên em gửi cả một vườn hoa để chị lấy may nhee.</p>
   <span class="chip">🍀 Mai chị sẽ làm bài thật tốtt</span>
@@ -137,9 +145,9 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
  <section class="sec"><div class="in">
   <h2 class="rv">Góc ảnh nhỏ</h2>
   <div class="pols">
-   <figure class="pol rv" style="--r:-4deg"><span class="tape"></span><label class="ph"><input type="file" accept="image/*" hidden><span>＋<br>thêm ảnh</span></label><figcaption contenteditable="true" spellcheck="false">Chị ở đây nee</figcaption></figure>
-   <figure class="pol rv" style="--r:3deg;margin-top:20px"><span class="tape"></span><label class="ph"><input type="file" accept="image/*" hidden><span>＋<br>thêm ảnh</span></label><figcaption contenteditable="true" spellcheck="false">Nỗ lực của chịi</figcaption></figure>
-   <figure class="pol rv" style="--r:-2deg"><span class="tape"></span><label class="ph"><input type="file" accept="image/*" hidden><span>＋<br>thêm ảnh</span></label><figcaption contenteditable="true" spellcheck="false">Chị cười xinh lắm íi</figcaption></figure>
+   <figure class="pol rv" style="--r:-4deg"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Nàng ngốc đây nèe</figcaption></figure>
+   <figure class="pol rv" style="--r:3deg;margin-top:20px"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Những nỗ lực của nàng ngốc</figcaption></figure>
+   <figure class="pol rv" style="--r:-2deg"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Nàng ngốc cũng nên nhớ là nàng cười xinh lắmm</figcaption></figure>
   </div>
  </div></section>
 
@@ -165,7 +173,7 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
 
 Đôi lời gửi chị là dù cho chị có cảm thấy mình thi được hay hong hãy cứ tự tin lên cho emm, bước ra khỏi phòng thi đừng suy nghĩ về nó nữa mà hãy nhớ rằng chị đã cố gắng hết sức rui chị xứng đáng được tự hào vì bài làm của mình. Bản thân em cũng thế, em vẫn sẽ luôn tự hào về chị. Và được nói chuyện với chị là niềm vinh hạnh thật sự của em.
 
-Em sẽ ở đây, vẫn bên cạnh chị nếu chị muốn được tâm sự, muốn được giải bày, em vẫn ở đâyyy. Nếu chị hong thích nhắn thì em có thể qua với chị hoặc đôi khi chỉ cần chị nói thui em cũng chạy qua bên cạnh chị, tuy có thể sẽ ngại và ko biết nói gì=))) nhma em vẫn mong chị sẽ hong phải cô đơn vì luôn có em ở bên cạnh chị!!!
+Em sẽ ở đây, vẫn bên cạnh chị nếu chị muốn được tâm sự, muốn được giải bày, em vẫn ở đâyyy. Nếu chị hong thích nhắn thì em có thể qua với chị hoặc đôi khi chỉ cần chị nói thui em cũng chạy qua bên cạnh chị có thể sẽ ngại và ko nói gì=))) nhma em vẫn mong chị hiểu rằng vẫn luôn có em ở bên cạnh chị!!!
 
 Chúc chị thi thật tốttttt nhe❤️</div>
    <div class="sign">em, luôn cổ vũ chị ♡</div>
@@ -176,6 +184,7 @@ Chúc chị thi thật tốttttt nhe❤️</div>
 </main>
 <div id="bloom" hidden><canvas></canvas></div>
 <div id="bq" hidden role="dialog" aria-modal="true" aria-label="Bó hoa may mắn"><div class="bqc"><button class="x" id="bqx" aria-label="Đóng">✕</button><h3>Bó hoa may mắn của chị</h3><div id="bqsvg"></div><p>Cẩm chướng và cúc tana cho chị thêm xinh, quả bóng rổ để chị ghi điểm thật caoo, và bé cún với Lion canh cho chị thi thật tốtt ♡</p></div></div>
+<div id="pview" hidden role="dialog" aria-modal="true" aria-label="Xem ảnh"><div class="pvc"><button class="x" id="pvx" aria-label="Đóng">✕</button><div class="pv-flowers" id="pvfl" aria-hidden="true"></div><img id="pvimg" alt="Ảnh của chị"><p id="pvcap"></p></div></div>
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -268,9 +277,46 @@ function openBq(){BQ=BQ||buildBQ();$('#bqsvg').innerHTML=BQ;bq.hidden=false;$('#
 $('#bqx').onclick=closeBq;bq.onclick=e=>{if(e.target===bq)closeBq()};addEventListener('keydown',e=>{if(e.key==='Escape')closeBq()});
 $('#again').onclick=e=>{if(busy)return;const b=e.currentTarget.getBoundingClientRect();burst(b.left+b.width/2,b.top+b.height/2,openBq)};
 
-/* ---------- ảnh ---------- */
-$$('.ph').forEach((l,i)=>{const inp=l.querySelector('input'),set=u=>{l.style.backgroundImage='url("'+u+'")';l.classList.add('has')};
- if(PHOTOS[i])set(PHOTOS[i]);inp.onchange=()=>inp.files[0]&&set(URL.createObjectURL(inp.files[0]))});
+/* ---------- ảnh & khung hoa xem ảnh ---------- */
+const pv=$('#pview'),pvImg=$('#pvimg'),pvCap=$('#pvcap'),pvFl=$('#pvfl');
+let pvBuilt=false;
+function buildPvFlowers(){
+ if(pvBuilt)return;pvBuilt=true;
+ const items=[
+  [LEAF[0],-14,-18,62,-42,.05],[LEAF[1],28,-22,56,18,.1],[CARN[0],-16,-14,76,-15,.15],[CARN[2],32,-16,58,20,.22],[TANA[0],8,26,38,10,.28],[TANA[1],56,-8,32,-15,.32],
+  [LEAF[1],null,-16,64,135,.08,null,-14],[LEAF[0],null,26,56,-155,.14,null,-20],[CARN[1],null,-14,78,15,.18,null,-14],[CARN[3],null,32,58,-20,.25,null,-16],[TANA[0],null,10,38,25,.3,null,26],[TANA[2],null,56,32,0,.35,null,-8],
+  [LEAF[0],null,-18,52,40,.12,-14,null],[CARN[4],null,-12,50,25,.2,-10,null],[TANA[1],null,24,32,-10,.28,-16,null],
+  [LEAF[1],-16,null,54,-130,.12,null,-14],[CARN[2],-12,null,52,-20,.2,null,-12],[TANA[0],26,null,34,15,.28,null,-14]
+ ];
+ pvFl.innerHTML=items.map(([c,l,t,s,r,d,ri,b])=>{
+  const pos=(l!=null?`left:${l}px;`:'')+(ri!=null?`right:${ri}px;`:'')+(t!=null?`top:${t}px;`:'')+(b!=null?`bottom:${b}px;`:'');
+  return `<span style="position:absolute;${pos}width:${s}px;height:${s}px;transform:rotate(${r}deg)"><img src="${c.toDataURL()}" alt="" class="pop" style="width:100%;height:100%;display:block;--d:${d}s"></span>`;
+ }).join('');
+}
+function openPhoto(src,cap){
+ if(!src)return;
+ buildPvFlowers();
+ pvImg.src=src;
+ pvCap.textContent=cap||'';
+ pv.hidden=false;
+ $('#pvx').focus();
+}
+const closePv=()=>{pv.hidden=true};
+$('#pvx').onclick=closePv;
+pv.onclick=e=>{if(e.target===pv)closePv()};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!pv.hidden)closePv()});
+
+const CAPTIONS=['Chị xinh nhất ♡','Chị ở đây nè','Một ngày đáng nhớ','Cười lên nào'];
+$$('.ph').forEach((el,i)=>{
+ const src=PHOTOS[i];
+ if(src){el.style.backgroundImage='url("'+src+'")';el.classList.add('has')}
+ const open=()=>{
+  const fig=el.closest('figure')?.querySelector('figcaption');
+  openPhoto(src,fig?fig.textContent.trim():CAPTIONS[i]||'');
+ };
+ el.onclick=open;
+ el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}};
+});
 
 /* ---------- bùa may mắn ---------- */
 function hearts(x,y){for(let k=0;k<5;k++){const h=document.createElement('span');h.className='heart';h.textContent=pick(['♡','✿','❀','🌸']);
