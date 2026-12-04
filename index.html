@@ -71,7 +71,7 @@ h2{font:700 clamp(34px,6vw,48px)/1.2 'Dancing Script',cursive;color:var(--deep);
 .pol{margin:0;width:230px;background:#fffdf8;padding:12px 12px 16px;box-shadow:0 12px 28px var(--sh);transform:rotate(var(--r));position:relative;transition:transform .3s;color:#4a3a3d}
 .pol:hover{transform:rotate(0) scale(1.03)}
 .pol .ph{display:grid;width:100%;aspect-ratio:1;border-radius:2px}
-.pol figcaption{font:700 21px 'Dancing Script',cursive;text-align:center;margin-top:12px;outline:0;color:#8a4558}
+.pol figcaption{font:700 21px 'Dancing Script',cursive;text-align:center;margin-top:12px;color:#8a4558;user-select:none;-webkit-user-select:none;cursor:default}
 .tape{position:absolute;top:-13px;left:50%;width:84px;height:26px;margin-left:-42px;background:#f4cdd5cc;transform:rotate(-4deg);z-index:2;box-shadow:0 1px 3px #0002}
 
 /* checklist */
@@ -84,13 +84,12 @@ h2{font:700 clamp(34px,6vw,48px)/1.2 'Dancing Script',cursive;color:var(--deep);
 .list input:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
 #done{text-align:center;font:700 26px 'Dancing Script',cursive;color:var(--deep);margin-top:22px;min-height:40px}
 
-/* letter */
-.letter{max-width:580px;margin:auto;background:var(--paper);border:1px solid var(--line);padding:clamp(28px,6vw,54px);box-shadow:0 18px 50px var(--sh);position:relative;border-radius:4px;background-image:repeating-linear-gradient(transparent 0 37px,var(--line) 37px 38px)}
+/* letter - khóa cố định chữ và cấu trúc */
+.letter{max-width:580px;margin:auto;background:var(--paper);border:1px solid var(--line);padding:clamp(28px,6vw,54px);box-shadow:0 18px 50px var(--sh);position:relative;border-radius:4px;background-image:repeating-linear-gradient(transparent 0 37px,var(--line) 37px 38px);user-select:none;-webkit-user-select:none;cursor:default}
 .letter:before{content:'✿';position:absolute;right:20px;top:12px;color:var(--rose);font-size:24px}
 .letter .to{font:700 30px 'Dancing Script',cursive;color:var(--deep);margin-bottom:10px}
-.body{font:500 20px/38px 'Cormorant Garamond',serif;white-space:pre-line;outline:0}
+.body{font:500 20px/38px 'Cormorant Garamond',serif;white-space:pre-line;overflow-wrap:break-word}
 .sign{font:700 30px 'Dancing Script',cursive;color:var(--rose);text-align:right;margin-top:22px}
-.tip{text-align:center;font-size:12px;color:var(--mute);margin-top:16px}
 .center{text-align:center;margin-top:36px}
 footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 500 17px 'Cormorant Garamond',serif}
 .heart{position:fixed;z-index:60;pointer-events:none;font-size:22px;animation:up 1.2s ease-out forwards}
@@ -116,7 +115,7 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
 #pview{position:fixed;inset:0;z-index:95;display:grid;place-items:center;padding:24px;background:#3b1f2acc;backdrop-filter:blur(4px)}
 .pvc{position:relative;background:var(--paper);border:2px solid var(--rose2);border-radius:22px;padding:14px 14px 20px;width:fit-content;max-width:min(86vw,400px);box-shadow:0 22px 60px #0007;text-align:center;animation:bpop .45s cubic-bezier(.34,1.56,.64,1) both}
 #pvimg{display:block;width:auto;max-width:100%;max-height:60svh;border-radius:14px;margin:0 auto;border:1px solid var(--line)}
-#pvcap{font:700 26px 'Dancing Script',cursive;color:var(--deep);margin:14px 8px 0}
+#pvcap{font:700 26px 'Dancing Script',cursive;color:var(--deep);margin:14px 8px 0;user-select:none;-webkit-user-select:none}
 .pv-flowers{position:absolute;inset:0;pointer-events:none;z-index:2}
 #pvx{z-index:5;right:10px;top:10px;background:var(--paper);box-shadow:0 3px 10px #0003}
 
@@ -169,9 +168,9 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
  <section class="sec"><div class="in">
   <h2 class="rv">Góc ảnh nhỏ</h2>
   <div class="pols">
-   <figure class="pol rv" style="--r:-4deg"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Nàng ngốc nèe</figcaption></figure>
-   <figure class="pol rv" style="--r:3deg;margin-top:20px"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Nỗ lực của nàng ngốc</figcaption></figure>
-   <figure class="pol rv" style="--r:-2deg"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Nàng ngốc cũng nên nhớ là nàng ngốc cười xinh lắm aa</figcaption></figure>
+   <figure class="pol rv" style="--r:-4deg"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption>Nàng ngốc nèe</figcaption></figure>
+   <figure class="pol rv" style="--r:3deg;margin-top:20px"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption>Nỗ lực của nàng</figcaption></figure>
+   <figure class="pol rv" style="--r:-2deg"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption>Nàng ngốc cũng nên nhớ là mình cười xinh lắm đấyy</figcaption></figure>
   </div>
  </div></section>
 
@@ -192,8 +191,8 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
   <h2 class="rv"></h2>
   <p class="sub rv">Vài dòng em muốn chị đọc trước khi đi thii.</p>
   <article class="letter rv">
-   <div class="to" contenteditable="true" spellcheck="false">Dear chị Hà Lê Phương Nghi,</div>
-   <div class="body" contenteditable="true" spellcheck="false">Mới đó mà nhanh ghê em nhớ đâu hôm bữa mới là "thử thách 14 ngày ôn thi CF và IB " thui mà hôm nay chị thi ruiiiii. Em chúc chị hôm nay thi sẽ thật thật tốt, làm đâu được đó, vô thi hong quên. Chị cứ làm hết sức mình ii, còn lại để may mắn lo. Em nhờ cả vườn hoa này giữ hộ chị rồi.
+   <div class="to">Dear chị Suri,</div>
+   <div class="body">Mới đó mà nhanh ghê, em nhớ đâu hôm bữa mới là "thử thách 14 ngày ôn thi CF và IB " thui mà hôm nay chị thi ruiiiii. Em chúc chị hôm nay thi sẽ thật thật tốt, làm đâu được đó, vô thi hong quên. Chị cứ làm hết sức mình ii, còn lại để may mắn lo. Em nhờ cả vườn hoa này giữ hộ chị rồi.
 
 Đôi lời gửi chị là dù cho chị có cảm thấy mình thi được hay hong hãy cứ tự tin lên cho emm, bước ra khỏi phòng thi đừng suy nghĩ về nó nữa mà hãy nhớ rằng chị đã cố gắng hết sức rui chị xứng đáng được tự hào vì bài làm của mình. Bản thân em cũng thế, em vẫn sẽ luôn tự hào về chị. Và được nói chuyện với chị là niềm vinh hạnh thật sự của em.
 
@@ -208,7 +207,7 @@ Chúc chị thi thật tốttttt nhe❤️</div>
 </main>
 
 <button id="musicBtn" type="button" aria-label="Bật hoặc tắt nhạc"><span class="disc">♪</span><span id="musicTxt">Bật nhạc</span></button>
-<audio id="bgm" loop preload="auto"></audio>
+<audio id="bgm" src="nhac.mp3" loop preload="auto"></audio>
 
 <div id="bloom" hidden><canvas></canvas></div>
 <div id="bq" hidden role="dialog" aria-modal="true" aria-label="Bó hoa may mắn"><div class="bqc"><button class="x" id="bqx" aria-label="Đóng">✕</button><h3>Bó hoa may mắn của chị</h3><div id="bqsvg"></div><p>Cẩm chướng và cúc tana cho chị thêm xinh, quả bóng rổ để chị ghi điểm thật caoo, và bé cún với Lion canh cho chị thi thật tốtt ♡</p></div></div>
@@ -216,9 +215,8 @@ Chúc chị thi thật tốttttt nhe❤️</div>
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-/* Muốn ảnh có sẵn: điền đường dẫn vào đây theo thứ tự: [ảnh tròn, ảnh 1, ảnh 2, ảnh 3] */
+/* Danh sách 4 ảnh cố định: [ảnh tròn, ảnh 1, ảnh 2, ảnh 3] */
 const PHOTOS=['avt.jpg', 'chidayne.jpg', 'noluccuachi.jpg', 'anhchicuoi.jpg'];
-/* Muốn dùng bài nhạc riêng: tải file .mp3 lên GitHub và điền tên file (ví dụ 'nhac.mp3'). Nếu chưa có file, web sẽ tự phát giai điệu hộp nhạc có sẵn */
 const MUSIC_URL='nhac.mp3';
 
 /* ---------- vẽ hoa ---------- */
@@ -274,13 +272,13 @@ const pick=a=>a[Math.floor(rnd()*a.length)];
  g.innerHTML=spots.map(([c,pos,s,rot,op,del])=>`<img src="${c.toDataURL()}" alt="" class="bg-bot" style="${pos};width:${s}px;height:${s}px;--rot:${rot}deg;opacity:${op};animation-delay:-${del}s">`).join('');
 })();
 
-/* ---------- cơ chế phát nhạc (MP3 hoặc Hộp nhạc tích hợp) ---------- */
+/* ---------- phát nhạc MP3 (dự phòng hộp nhạc nếu file lỗi) ---------- */
 const bgm=$('#bgm'),musicBtn=$('#musicBtn'),musicTxt=$('#musicTxt');
-let musicPlaying=false,userPaused=false,useSynth=!MUSIC_URL;
+let userPaused=false,mp3Broken=false;
 let actx=null,synthTimer=null,stepIdx=0;
-if(MUSIC_URL){bgm.src=MUSIC_URL;bgm.volume=0.55;bgm.onerror=()=>{useSynth=true;if(musicPlaying)startSynth()}}
+bgm.volume=0.75;
+bgm.addEventListener('error',()=>{mp3Broken=true;if(!userPaused)startSynth()});
 
-// Giai điệu hộp nhạc dịu êm (F Major) dùng khi chưa có file MP3
 const MELODY=[
  [659.25,349.23,1],[587.33,0,1],[523.25,440.00,1],[440.00,0,1],[523.25,329.63,2],[0,0,1],
  [587.33,293.66,1],[523.25,0,1],[440.00,349.23,1],[392.00,0,1],[440.00,261.63,2],[0,0,1],
@@ -304,7 +302,7 @@ function startSynth(){
  actx=actx||new (window.AudioContext||window.webkitAudioContext)();
  if(actx.state==='suspended')actx.resume();
  const tick=()=>{
-  if(!musicPlaying)return;
+  if(userPaused)return;
   const [m,b,len]=MELODY[stepIdx%MELODY.length];
   stepIdx++;
   if(m)playBell(m,0.75*len,0.09);
@@ -312,37 +310,39 @@ function startSynth(){
  };
  tick();
  synthTimer=setInterval(tick,520);
+ setMusicUI(true);
 }
 function stopSynth(){
  clearInterval(synthTimer);synthTimer=null;
  if(actx&&actx.state==='running')actx.suspend();
 }
-function updateMusicUI(){
- musicBtn.classList.toggle('playing',musicPlaying);
- musicTxt.textContent=musicPlaying?'Đang phát ♪':'Bật nhạc';
+function setMusicUI(on){
+ musicBtn.classList.toggle('playing',on);
+ musicTxt.textContent=on?'Đang phát ♪':'Bật nhạc';
 }
 function playMusic(){
- if(musicPlaying)return;
- musicPlaying=true;updateMusicUI();
- if(!useSynth&&MUSIC_URL){
-  bgm.play().catch(()=>{useSynth=true;if(musicPlaying)startSynth()});
- }else{
-  startSynth();
+ if(mp3Broken){startSynth();return}
+ if(!bgm.paused){setMusicUI(true);return}
+ const p=bgm.play();
+ if(p&&p.then){
+  p.then(()=>setMusicUI(true)).catch(()=>{
+   if(bgm.error){mp3Broken=true;startSynth()}
+  });
  }
 }
 function pauseMusic(){
- musicPlaying=false;updateMusicUI();
- bgm.pause();stopSynth();
+ bgm.pause();stopSynth();setMusicUI(false);
 }
 function autoStartMusic(){
- if(!musicPlaying&&!userPaused)playMusic();
+ if(!userPaused)playMusic();
 }
 musicBtn.onclick=e=>{
  e.stopPropagation();
- if(musicPlaying){userPaused=true;pauseMusic()}
+ const isPlaying=!bgm.paused||Boolean(synthTimer);
+ if(isPlaying){userPaused=true;pauseMusic()}
  else{userPaused=false;playMusic()}
 };
-document.addEventListener('pointerdown',e=>{if(!musicBtn.contains(e.target))autoStartMusic()},{once:true});
+['pointerdown','click','keydown'].forEach(ev=>document.addEventListener(ev,e=>{if(!musicBtn.contains(e.target))autoStartMusic()},{passive:true}));
 
 /* ---------- bung hoa ngập màn hình ---------- */
 const ov=$('#bloom'),cv=ov.firstElementChild,cx=cv.getContext('2d');
