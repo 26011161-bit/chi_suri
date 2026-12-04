@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thư nhỏ gửi chị ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf1e6;--bg2:#fae7e8;--paper:#fffaf2;--ink:#4a3a3d;--mute:#9a7b78;--rose:#d9788d;--rose2:#f6d3da;--deep:#8a4558;--sage:#7f9170;--line:#ecd8d0;--sh:#a1627026;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1c23;--bg2:#33222b;--paper:#3b2a33;--ink:#f6e8ea;--mute:#d0aeb3;--rose:#f09aae;--rose2:#5a3342;--deep:#ffc3d0;--sage:#a9bc98;--line:#553b46;--sh:#0007}}
+:root[data-theme="dark"]{--bg:#2a1c23;--bg2:#33222b;--paper:#3b2a33;--ink:#f6e8ea;--mute:#d0aeb3;--rose:#f09aae;--rose2:#5a3342;--deep:#ffc3d0;--sage:#a9bc98;--line:#553b46;--sh:#0007}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 'Be Vietnam Pro',sans-serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}
+.script{font-family:'Dancing Script',cursive;font-weight:700}
+/* HERO */
+.hero{min-height:100svh;display:grid;place-items:center;position:relative;overflow:hidden;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 42%,var(--paper),var(--bg) 75%)}
+.hero h1{font:700 clamp(42px,9vw,68px)/1.1 'Dancing Script',cursive;color:var(--deep);margin:26px 0 8px}
+.hero p{font:italic 500 19px 'Cormorant Garamond',serif;color:var(--mute);margin:0}
+.hint{margin-top:26px!important;font:300 13px 'Be Vietnam Pro',sans-serif!important;animation:blink 2s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35}}
+.envelope{width:190px;height:130px;margin:0 auto;position:relative;cursor:pointer;filter:drop-shadow(0 14px 14px var(--sh));animation:wob 3.2s ease-in-out infinite;outline-offset:10px}
+@keyframes wob{0%,100%{transform:rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+.envelope>*{position:absolute;inset:0}
+.env-back{background:#e6cfb0;border-radius:6px}
+.env-card{background:#fffaf0;inset:10px 14px 16px!important;border-radius:3px;transition:transform .6s .25s}
+.env-front{background:linear-gradient(145deg,#f6e6d0,#e9d2b6);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:6px}
+.env-flap{background:#f3e1c8;clip-path:polygon(0 0,100% 0,50% 60%);transform-origin:top;transition:transform .6s;z-index:3}
+.seal{inset:auto!important;left:50%;top:50%;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;background:#c9748a;color:#fff;display:grid;place-items:center;z-index:4;box-shadow:0 3px 7px #7e465055;transition:.4s}
+.envelope.open{animation:none}.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}.envelope.open .env-card{transform:translateY(-34px)}.envelope.open .seal{opacity:0}
+.primary{border-radius:30px;padding:12px 26px;background:var(--rose2);color:var(--deep);box-shadow:0 6px 16px var(--sh);font-weight:500;transition:.25s;margin-top:22px}
+.primary:hover{transform:translateY(-2px)}
+.fl{position:absolute;pointer-events:none;opacity:.75;animation:drift 9s ease-in-out infinite}
+.fl:nth-child(1){left:8%;top:14%;font-size:30px}.fl:nth-child(2){right:9%;top:24%;font-size:24px;animation-delay:-3s}.fl:nth-child(3){left:14%;bottom:15%;font-size:22px;animation-delay:-5s}.fl:nth-child(4){right:12%;bottom:12%;font-size:32px;animation-delay:-2s}
+@keyframes drift{50%{transform:translateY(-16px) rotate(10deg)}}
+/* BLOOM OVERLAY */
+#bloom{position:fixed;inset:0;z-index:100}#bloom canvas{display:block}
+/* SECTIONS */
+.sec{padding:84px 20px}.sec:nth-of-type(even){background:var(--bg2)}
+.in{max-width:900px;margin:auto}
+h2{font:700 clamp(34px,6vw,48px)/1.2 'Dancing Script',cursive;color:var(--deep);text-align:center;margin:0 0 8px}
+.sub{font:italic 500 19px 'Cormorant Garamond',serif;color:var(--mute);text-align:center;margin:0 auto 40px;max-width:480px}
+.intro{text-align:center}
+.avatar{width:170px;height:170px;border-radius:50%;margin:0 auto 22px;box-shadow:0 0 0 7px var(--paper),0 0 0 9px var(--rose2),0 14px 30px var(--sh);position:relative}
+.ph{display:grid;place-items:center;text-align:center;cursor:pointer;background:var(--rose2) center/cover;color:var(--deep);font-size:12px;line-height:1.4;border:2px dashed var(--rose)}
+.ph.has span{display:none}.ph.has{border-style:solid;border-color:var(--paper)}
+.avatar:after{content:'🌸';position:absolute;right:-6px;top:-6px;font-size:34px}
+.chip{display:inline-block;background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:6px 16px;font-size:14px;color:var(--deep);margin-top:6px;box-shadow:0 4px 10px var(--sh)}
+/* compliments */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:26px 26px 26px 6px;padding:28px 22px;text-align:center;box-shadow:0 10px 26px var(--sh);transition:transform .3s}
+.card:nth-child(2){border-radius:26px 26px 6px 26px}.card:hover{transform:rotate(-1.5deg) translateY(-4px)}
+.card i{font-style:normal;font-size:46px;display:block}
+.card h3{font:600 24px 'Cormorant Garamond',serif;color:var(--deep);margin:8px 0 6px}
+.card p{margin:0;font-size:14.5px;color:var(--mute)}
+/* polaroids */
+.pols{display:flex;flex-wrap:wrap;justify-content:center;gap:34px 28px}
+.pol{margin:0;width:230px;background:#fffdf8;padding:12px 12px 16px;box-shadow:0 12px 28px var(--sh);transform:rotate(var(--r));position:relative;transition:transform .3s;color:#4a3a3d}
+.pol:hover{transform:rotate(0) scale(1.03)}
+.pol .ph{display:grid;width:100%;aspect-ratio:1;border-radius:2px}
+.pol figcaption{font:700 21px 'Dancing Script',cursive;text-align:center;margin-top:12px;outline:0;color:#8a4558}
+.tape{position:absolute;top:-13px;left:50%;width:84px;height:26px;margin-left:-42px;background:#f4cdd5cc;transform:rotate(-4deg);z-index:2;box-shadow:0 1px 3px #0002}
+/* checklist */
+.list{max-width:460px;margin:auto;display:grid;gap:11px}
+.list label{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:13px 18px;cursor:pointer;box-shadow:0 5px 14px var(--sh);transition:.25s;user-select:none}
+.list input{appearance:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--rose);flex:none;display:grid;place-items:center;margin:0;transition:.25s;cursor:pointer}
+.list input:checked{background:var(--rose);animation:pop .4s}.list input:checked:after{content:'✓';color:#fff;font-size:15px}
+.list label:has(input:checked){background:var(--rose2);text-decoration:line-through;text-decoration-color:var(--rose);color:var(--mute)}
+@keyframes pop{50%{transform:scale(1.35)}}
+.list input:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+#done{text-align:center;font:700 26px 'Dancing Script',cursive;color:var(--deep);margin-top:22px;min-height:40px}
+/* letter */
+.letter{max-width:580px;margin:auto;background:var(--paper);border:1px solid var(--line);padding:clamp(28px,6vw,54px);box-shadow:0 18px 50px var(--sh);position:relative;border-radius:4px;background-image:repeating-linear-gradient(transparent 0 37px,var(--line) 37px 38px)}
+.letter:before{content:'✿';position:absolute;right:20px;top:12px;color:var(--rose);font-size:24px}
+.letter .to{font:700 30px 'Dancing Script',cursive;color:var(--deep);margin-bottom:10px}
+.body{font:500 20px/38px 'Cormorant Garamond',serif;white-space:pre-line;outline:0}
+.sign{font:700 30px 'Dancing Script',cursive;color:var(--rose);text-align:right;margin-top:22px}
+.tip{text-align:center;font-size:12px;color:var(--mute);margin-top:16px}
+.center{text-align:center;margin-top:36px}
+footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 500 17px 'Cormorant Garamond',serif}
+.heart{position:fixed;z-index:60;pointer-events:none;font-size:22px;animation:up 1.2s ease-out forwards}
+@keyframes up{to{transform:translateY(-90px) scale(1.3);opacity:0}}
+.rv{opacity:0;transform:translateY(18px);transition:.8s}.rv.on{opacity:1;transform:none}
+#bq{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:20px;background:#3b1f2acc;backdrop-filter:blur(4px)}
+.bqc{background:var(--paper);border-radius:28px;padding:22px 20px 26px;max-width:400px;width:100%;max-height:100%;overflow:auto;text-align:center;box-shadow:0 20px 60px #0006;position:relative}
+.bqc h3{font:700 32px 'Dancing Script',cursive;color:var(--deep);margin:4px 0 0}
+.bqc p{font:italic 500 18px/1.5 'Cormorant Garamond',serif;color:var(--mute);margin:6px 8px 0}
+#bqsvg svg{width:100%;max-width:340px;height:auto;display:block;margin:0 auto;transform-origin:50% 95%;animation:sway 5s 3s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(1.6deg)}}
+.x{position:absolute;right:14px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--rose2);color:var(--deep)}
+.pop,.tw{transform-box:fill-box;transform-origin:center}
+.pop{animation:bpop .6s cubic-bezier(.34,1.56,.64,1) both;animation-delay:var(--d)}
+@keyframes bpop{from{transform:scale(0);opacity:0}}
+.peek{animation:peek .7s cubic-bezier(.34,1.56,.64,1) both;animation-delay:var(--d)}
+@keyframes peek{from{transform:translateY(40px);opacity:0}}
+.tw{animation:tw 2s ease-in-out infinite}@keyframes tw{50%{opacity:.2;transform:scale(.6)}}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+@media(max-width:680px){.grid{grid-template-columns:1fr;max-width:340px;margin:auto}.sec{padding:66px 18px}.pol{width:210px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<section class="hero" id="hero">
+ <span class="fl">✿</span><span class="fl">❀</span><span class="fl">♡</span><span class="fl">✿</span>
+ <div>
+  <div class="envelope" id="env" role="button" tabindex="0" aria-label="Mở phong bì">
+   <div class="env-back"></div><div class="env-card"></div><div class="env-front"></div><div class="env-flap"></div><div class="seal">♡</div>
+  </div>
+  <h1>Thư nhỏ gửi chị</h1>
+  <p>Có những điều nói bằng một bức thư sẽ dễ thương hơn.</p>
+  <p class="hint">chạm vào bức thư nha chịi ♡</p>
+  <button class="primary" id="openBtn">Mở thư</button>
+ </div>
+</section>
+
+<main id="main" hidden>
+ <section class="sec intro"><div class="in">
+  <label class="avatar ph"><input type="file" accept="image/*" hidden><span>＋<br>ảnh của chị</span></label>
+  <h2>Mai chị thi rùii nè!</h2>
+  <p class="sub">Em hong làm bài giúp chị được, nên em gửi cả một vườn hoa để chị lấy may nhee.</p>
+  <span class="chip">🍀 Mai chị sẽ làm bài thật tốtt</span>
+ </div></section>
+
+ <section class="sec"><div class="in">
+  <h2 class="rv">Vài điều em muốn khen chị</h2>
+  <p class="sub rv">Em nghĩ mãi, cuối cùng chọn ra mấy điều này.</p>
+  <div class="grid">
+   <article class="card rv"><i>🌸</i><h3>Chăm chỉ lắm luôn áa</h3><p>Em biết chị đã cố gắng rất nhiều. Mọi nỗ lực của chị đều đáng được ghi nhận.</p></article>
+   <article class="card rv"><i>🌼</i><h3>Giỏi mà vẫn dịu dàng</h3><p>Hiếm ai vừa giỏi vừa dễ thương như chị. Mai chị cứ bình tĩnh, kiến thức sẽ tự tìm về với chị thuii.</p></article>
+   <article class="card rv"><i>🌷</i><h3>Nụ cười của chị</h3><p>Chị cười dễ thương lắmmmmm, em nhớ về lúc chị cười với em, em cứ bất giác cười hoài lun.</p></article>
+  </div>
+ </div></section>
+
+ <section class="sec"><div class="in">
+  <h2 class="rv">Góc ảnh nhỏ</h2>
+  <div class="pols">
+   <figure class="pol rv" style="--r:-4deg"><span class="tape"></span><label class="ph"><input type="file" accept="image/*" hidden><span>＋<br>thêm ảnh</span></label><figcaption contenteditable="true" spellcheck="false">Chị ở đây nee</figcaption></figure>
+   <figure class="pol rv" style="--r:3deg;margin-top:20px"><span class="tape"></span><label class="ph"><input type="file" accept="image/*" hidden><span>＋<br>thêm ảnh</span></label><figcaption contenteditable="true" spellcheck="false">Nỗ lực của chịi</figcaption></figure>
+   <figure class="pol rv" style="--r:-2deg"><span class="tape"></span><label class="ph"><input type="file" accept="image/*" hidden><span>＋<br>thêm ảnh</span></label><figcaption contenteditable="true" spellcheck="false">Chị cười xinh lắm íi</figcaption></figure>
+  </div>
+ </div></section>
+
+ <section class="sec"><div class="in">
+  <h2 class="rv">Bùa may mắn cho hôm nay với ngày maii</h2>
+  <p class="sub rv">Chị tick đủ năm điều này là em yên tâm ròi.</p>
+  <div class="list rv" id="list">
+   <label><input type="checkbox">Ngủ đủ giấc tối nay 😴</label>
+   <label><input type="checkbox">Ăn sáng thật ngon 🥐</label>
+   <label><input type="checkbox">Mang đủ bút và giấy tờ ✏️</label>
+   <label><input type="checkbox">Chị nhớ hít thở sâu trước khi vào phòng thii</label>
+   <label><input type="checkbox">Nhớ rằng chị giỏi hơn chị nghĩ 💪</label>
+  </div>
+  <div id="done" aria-live="polite"></div>
+ </div></section>
+
+ <section class="sec"><div class="in">
+  <h2 class="rv"></h2>
+  <p class="sub rv">Vài dòng em muốn chị đọc trước khi đi thii.</p>
+  <article class="letter rv">
+   <div class="to" contenteditable="true" spellcheck="false">Dear chị Suri,</div>
+   <div class="body" contenteditable="true" spellcheck="false">Mới đó mà nhanh ghê em nhớ đâu hôm bữa mới là "thử thách 14 ngày ôn thi CF và IB " thui mà hôm nay chị thi ruiiiii. Em chúc chị hôm nay thi sẽ thật thật tốt, làm đâu được đó, vô thi hong quên. Chị cứ làm hết sức mình ii, còn lại để may mắn lo. Em nhờ cả vườn hoa này giữ hộ chị rồi.
+
+Đôi lời gửi chị là dù cho chị có cảm thấy mình thi được hay hong hãy cứ tự tin lên cho emm, bước ra khỏi phòng thi đừng suy nghĩ về nó nữa mà hãy nhớ rằng chị đã cố gắng hết sức rui chị xứng đáng được tự hào vì bài làm của mình. Bản thân em cũng thế, em vẫn sẽ luôn tự hào về chị. Và được nói chuyện với chị là niềm vinh hạnh thật sự của em.
+
+Em sẽ ở đây, vẫn bên cạnh chị nếu chị muốn được tâm sự, muốn được giải bày, em vẫn ở đâyyy. Nếu chị hong thích nhắn thì em có thể qua với chị hoặc đôi khi chỉ cần chị nói thui em cũng chạy qua bên cạnh chị, tuy có thể sẽ ngại và ko biết nói gì=))) nhma em vẫn mong chị sẽ hong phải cô đơn vì luôn có em ở bên cạnh chị!!!
+
+Chúc chị thi thật tốttttt nhe❤️</div>
+   <div class="sign">em, luôn cổ vũ chị ♡</div>
+  </article>
+  <div class="center"><button class="primary" id="again">Gửi chị thêm một bó hoa 🌸</button></div>
+ </div></section>
+ <footer>chúc chị thi thật tốt ♡</footer>
+</main>
+<div id="bloom" hidden><canvas></canvas></div>
+<div id="bq" hidden role="dialog" aria-modal="true" aria-label="Bó hoa may mắn"><div class="bqc"><button class="x" id="bqx" aria-label="Đóng">✕</button><h3>Bó hoa may mắn của chị</h3><div id="bqsvg"></div><p>Cẩm chướng và cúc tana cho chị thêm xinh, quả bóng rổ để chị ghi điểm thật caoo, và bé cún với Lion canh cho chị thi thật tốtt ♡</p></div></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* Muốn ảnh có sẵn: điền đường dẫn vào đây theo thứ tự: [ảnh tròn, ảnh 1, ảnh 2, ảnh 3] */
+const PHOTOS=['avt.pnj', 'chidayne.pnj', 'noluccuachi.pnj', 'anhchicuoi.pnj'];
+
+/* ---------- vẽ hoa ---------- */
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const mk=S=>{const c=document.createElement('canvas');c.width=c.height=S;return c};
+function carnation(p){const S=300,c=mk(S),x=c.getContext('2d');x.translate(S/2,S/2);const R=S*.45;
+ for(let L=0;L<6;L++){const r=R*(1-L*.13),n=20-L*2,rot=rnd()*6.28,g=x.createRadialGradient(0,0,r*.05,0,0,r);
+  g.addColorStop(0,p[0]);g.addColorStop(.7,p[1]);g.addColorStop(1,p[2]);x.beginPath();
+  for(let i=0;i<n*2;i++){const a=rot+i/(n*2)*6.283,q=r*(i%2?.84:1)*(.95+rnd()*.08);x[i?'lineTo':'moveTo'](Math.cos(a)*q,Math.sin(a)*q)}
+  x.closePath();x.shadowColor='rgba(110,25,50,.3)';x.shadowBlur=S*.025;x.fillStyle=g;x.fill();x.shadowBlur=0;
+  x.strokeStyle='rgba(120,30,55,.2)';x.lineWidth=1.2;x.stroke();
+  for(let i=0;i<n;i++){const a=rot+(i+.5)/n*6.283;x.beginPath();x.moveTo(Math.cos(a)*r*.2,Math.sin(a)*r*.2);x.lineTo(Math.cos(a)*r*.86,Math.sin(a)*r*.86);x.stroke()}}
+ return c}
+function tana(){const S=200,c=mk(S),x=c.getContext('2d');x.translate(S/2,S/2);
+ for(let k=0;k<2;k++)for(let i=0;i<13;i++){x.save();x.rotate(i/13*6.283+k*.24);x.beginPath();x.ellipse(S*.27,0,S*.17,S*.062,0,0,6.283);
+  x.fillStyle='#fffdf8';x.shadowColor='rgba(90,60,60,.3)';x.shadowBlur=3;x.fill();x.restore()}
+ const g=x.createRadialGradient(-3,-3,2,0,0,S*.12);g.addColorStop(0,'#ffe27a');g.addColorStop(1,'#e8a527');x.fillStyle=g;x.beginPath();x.arc(0,0,S*.115,0,6.283);x.fill();
+ x.fillStyle='rgba(150,90,10,.35)';for(let i=0;i<14;i++){const a=rnd()*6.283,d=rnd()*S*.085;x.beginPath();x.arc(Math.cos(a)*d,Math.sin(a)*d,1.6,0,6.283);x.fill()}
+ return c}
+function leaf(){const S=160,c=mk(S),x=c.getContext('2d');x.translate(S/2,S/2);x.beginPath();x.moveTo(0,-S*.45);x.quadraticCurveTo(S*.3,-S*.1,0,S*.45);x.quadraticCurveTo(-S*.3,-S*.1,0,-S*.45);
+ const g=x.createLinearGradient(0,-S*.4,0,S*.4);g.addColorStop(0,'#a3b78e');g.addColorStop(1,'#6f8860');x.fillStyle=g;x.fill();
+ x.strokeStyle='rgba(255,255,255,.4)';x.beginPath();x.moveTo(0,-S*.4);x.lineTo(0,S*.4);x.stroke();return c}
+const PAL=[['#b8344f','#e56b86','#f7a9ba'],['#e0627f','#f58fa6','#fcd0da'],['#f2a0b4','#f9c9d4','#fff1f4'],['#f7d8de','#fff0f2','#ffffff'],['#d24a68','#ee86a0','#fbc2cf']];
+const CARN=[...PAL,...PAL].map(carnation),TANA=[tana(),tana(),tana()],LEAF=[leaf(),leaf()];
+const pick=a=>a[Math.floor(rnd()*a.length)];
+
+/* ---------- bung hoa ngập màn hình ---------- */
+const ov=$('#bloom'),cv=ov.firstElementChild,cx=cv.getContext('2d');
+const back=t=>1+2.70158*Math.pow(t-1,3)+1.70158*Math.pow(t-1,2);
+let busy=false;
+function burst(ox,oy,onCovered){return new Promise(done=>{
+ busy=true;document.body.style.overflow='hidden';
+ const dpr=Math.min(devicePixelRatio||1,2),W=innerWidth,H=innerHeight;
+ cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';
+ const s=Math.max(64,Math.min(130,Math.min(W,H)/4.2)),items=[],R=Math.hypot(W/2,H/2);
+ const add=(spr,x,y,d)=>items.push({spr,x,y,d,r:rnd()*6.283,rs:(rnd()-.5)*.7,delay:Math.hypot(x-ox,y-oy)*.75+rnd()*140,fd:Math.hypot(x-W/2,y-H/2)/R*500});
+ const grid=(step,fn)=>{for(let y=-step*.4;y<H+step;y+=step)for(let x=-step*.4;x<W+step;x+=step)fn(x+(rnd()-.5)*step*.5,y+(rnd()-.5)*step*.5)};
+ grid(s*1.5,(x,y)=>add(pick(LEAF),x,y,s*(1.6+rnd()*.6)));
+ grid(s*.8,(x,y)=>add(pick(CARN),x,y,s*(1.55+rnd()*.5)));
+ grid(s*1.25,(x,y)=>add(pick(TANA),x,y,s*(.6+rnd()*.35)));
+ const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,G=rm?1:650,HOLD=700,
+  maxD=rm?1:Math.max(...items.map(i=>i.delay)),t1=maxD+G+HOLD,F=900,end=t1+500+F;
+ if(rm)items.forEach(i=>i.delay=0);
+ ov.hidden=false;let covered=false;const t0=performance.now();
+ (function frame(now){const e=now-t0;cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);
+  if(!covered&&e>t1){covered=true;onCovered&&onCovered()}
+  for(const i of items){let t=(e-i.delay)/G;if(t<=0)continue;t=Math.min(t,1);
+   let sc=back(t),al=1;const f=(e-t1-i.fd)/F;if(f>0){al=Math.max(0,1-f);sc*=1+.25*Math.min(f,1)}
+   if(al<=0)continue;cx.globalAlpha=al;cx.save();cx.translate(i.x,i.y);cx.rotate(i.r+i.rs*t);cx.scale(sc,sc);cx.drawImage(i.spr,-i.d/2,-i.d/2,i.d,i.d);cx.restore()}
+  if(e<end)requestAnimationFrame(frame);else{ov.hidden=true;document.body.style.overflow='';busy=false;done()}
+ })(t0);
+})}
+
+/* ---------- mở thư ---------- */
+const env=$('#env');
+function openLetter(){if(busy||env.classList.contains('open'))return;env.classList.add('open');
+ const b=env.getBoundingClientRect();
+ setTimeout(()=>burst(b.left+b.width/2,b.top+b.height/2,()=>{$('#hero').hidden=true;$('#main').hidden=false;scrollTo(0,0)}),520)}
+env.onclick=openLetter;$('#openBtn').onclick=openLetter;
+env.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}};
+/* ---------- bó hoa may mắn ---------- */
+let BQ;
+function buildBQ(){const T=.7;let n=0;const D=()=>(T+n++*.05).toFixed(2);
+ const sym=(id,c,S)=>`<symbol id="${id}" viewBox="0 0 ${S} ${S}"><image href="${c.toDataURL()}" width="${S}" height="${S}"/></symbol>`;
+ const put=(id,x,y,d,r)=>`<g transform="rotate(${r} ${x} ${y})"><g class="pop" style="--d:${D()}s"><use href="#${id}" x="${x-d/2}" y="${y-d/2}" width="${d}" height="${d}"/></g></g>`;
+ const ball=(x,y,r)=>`<g class="pop" style="--d:${D()}s"><circle cx="${x}" cy="${y}" r="${r}" fill="#f2923f" stroke="#8a3f1c" stroke-width="1.6"/><path d="M${x-r} ${y}H${x+r}M${x} ${y-r}V${y+r}M${x-r*.72} ${y-r*.7}Q${x-r*.15} ${y} ${x-r*.72} ${y+r*.7}M${x+r*.72} ${y-r*.7}Q${x+r*.15} ${y} ${x+r*.72} ${y+r*.7}" stroke="#8a3f1c" stroke-width="1.4" fill="none"/><ellipse cx="${x-r*.35}" cy="${y-r*.45}" rx="${r*.18}" ry="${r*.1}" fill="#fff" opacity=".5"/></g>`;
+ const paw=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="#fff" opacity=".55"><ellipse cy="3" rx="5" ry="4"/><circle cx="-6" cy="-3" r="2.2"/><circle cx="-2" cy="-7" r="2.2"/><circle cx="3" cy="-7" r="2.2"/><circle cx="7" cy="-3" r="2.2"/></g>`;
+ const cat=`<g class="peek" style="--d:${T+1.5}s"><path d="M-31-10L-27-40L-7-24ZM31-10L27-40L7-24Z" fill="#fbeee0" stroke="#d9b99a" stroke-width="1.5" stroke-linejoin="round"/><path d="M-26-17L-24-33L-14-24ZM26-17L24-33L14-24Z" fill="#f6a5b5"/><ellipse rx="35" ry="29" fill="#fbeee0" stroke="#d9b99a" stroke-width="1.5"/><path d="M-6-24v7M0-26v9M6-24v7" stroke="#e5b98f" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="-13" cy="-1" rx="3" ry="4" fill="#4a3a3d"/><ellipse cx="13" cy="-1" rx="3" ry="4" fill="#4a3a3d"/><circle cx="-12" cy="-2.5" r="1.1" fill="#fff"/><circle cx="14" cy="-2.5" r="1.1" fill="#fff"/><ellipse cx="-23" cy="8" rx="6" ry="4" fill="#f6a5b5" opacity=".6"/><ellipse cx="23" cy="8" rx="6" ry="4" fill="#f6a5b5" opacity=".6"/><path d="M-3 6h6l-3 4z" fill="#e8798f"/><path d="M0 10q-4 5-8 2M0 10q4 5 8 2" stroke="#4a3a3d" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M-26 4l-14-3M-26 8l-14 3M26 4l14-3M26 8l14 3" stroke="#b9a08c" stroke-width="1.2" stroke-linecap="round"/></g>`;
+ const dog=`<g class="peek" style="--d:${T+1.7}s"><ellipse cx="-33" cy="-2" rx="12" ry="23" transform="rotate(22 -33 -2)" fill="#b9835a"/><ellipse cx="33" cy="-2" rx="12" ry="23" transform="rotate(-22 33 -2)" fill="#b9835a"/><ellipse rx="34" ry="29" fill="#f1d4ae" stroke="#cfa77a" stroke-width="1.5"/><ellipse cx="14" cy="-6" rx="11" ry="12" fill="#c9966a" opacity=".85"/><ellipse cy="10" rx="16" ry="12" fill="#fff3df"/><ellipse cx="-13" cy="-6" rx="3" ry="4" fill="#4a3a3d"/><ellipse cx="13" cy="-6" rx="3" ry="4" fill="#4a3a3d"/><circle cx="-12" cy="-7.5" r="1.1" fill="#fff"/><circle cx="14" cy="-7.5" r="1.1" fill="#fff"/><ellipse cy="3" rx="6" ry="4" fill="#3a2a2c"/><path d="M0 7v4M-7 13q7 6 7-2q0 8 7 2" stroke="#3a2a2c" stroke-width="1.4" fill="none" stroke-linecap="round"/><ellipse cx="1" cy="19" rx="4" ry="5" fill="#f08aa0"/><ellipse cx="-24" cy="9" rx="5" ry="3.5" fill="#f6a5b5" opacity=".6"/><ellipse cx="24" cy="9" rx="5" ry="3.5" fill="#f6a5b5" opacity=".6"/></g>`;
+ let o=`<svg viewBox="0 0 360 460" role="img" aria-label="Bó hoa cẩm chướng, cúc tana, bóng rổ, chó và mèo"><defs>${[0,1,2,3,4].map(i=>sym('c'+i,CARN[i],300)).join('')}${sym('t',TANA[0],200)}${sym('l',LEAF[0],160)}<linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9d3db"/><stop offset="1" stop-color="#f0a9ba"/></linearGradient></defs>`;
+ o+='<ellipse cx="180" cy="448" rx="60" ry="7" fill="#000" opacity=".12"/><path d="M38 200Q180 178 322 200L214 434H146Z" fill="#f6e2c8"/>';
+ [[48,125,-55,86],[312,125,55,86],[92,55,-28,80],[268,52,28,80],[180,30,0,84],[28,195,-78,76],[332,195,78,76]].forEach(a=>o+=put('l',...a));
+ o+='<path d="M70 80Q95 150 140 205M292 76Q270 150 225 205" stroke="#6f8860" stroke-width="3" fill="none" stroke-linecap="round"/>';
+ [[180,82,92,0,10],[112,105,88,2,-20],[248,105,88,1,30],[70,160,84,3,5],[145,150,98,4,40],[215,150,98,1,-10],[290,160,84,0,60],[112,198,86,1,20],[180,208,100,3,0],[248,198,86,2,-30]].forEach(([x,y,d,i,r])=>o+=put('c'+i,x,y,d,r));
+ [[140,60,52],[220,62,52],[46,110,46],[314,112,46],[180,126,56],[112,158,50],[250,158,50],[78,214,46],[282,214,46],[150,240,44],[210,240,44],[36,170,40],[326,170,40]].forEach(([x,y,d],k)=>o+=put('t',x,y,d,k*27));
+ o+=ball(70,60,19)+ball(292,58,17);
+ o+=`<g transform="translate(95 230) scale(.82)">${cat}</g><g transform="translate(265 230) scale(.82)">${dog}</g>`;
+ o+='<path d="M55 252Q115 240 180 262Q245 240 305 252L214 434Q180 444 146 434Z" fill="url(#pg)"/><path d="M180 262V440" stroke="#fff" opacity=".35" stroke-width="1.5"/>'+paw(108,298,1.1)+paw(252,296,1.1)+paw(118,392,1);
+ o+=`<g class="peek" style="--d:${T+1.9}s"><g fill="#fbeee0" stroke="#d9b99a" stroke-width="1.3"><ellipse cx="83" cy="256" rx="8" ry="6"/><ellipse cx="108" cy="256" rx="8" ry="6"/></g><g fill="#f1d4ae" stroke="#cfa77a" stroke-width="1.3"><ellipse cx="252" cy="256" rx="8" ry="6"/><ellipse cx="277" cy="256" rx="8" ry="6"/></g></g>`;
+ o+='<path d="M180 330C150 300 112 322 138 348C152 360 172 343 180 330Z" fill="#d9788d"/><path d="M180 330C210 300 248 322 222 348C208 360 188 343 180 330Z" fill="#d9788d"/><path d="M176 336Q158 375 148 408L168 398L176 414Q186 378 182 338Z" fill="#c4607a"/><path d="M184 336Q204 375 214 408L194 398L186 414Z" fill="#b9546f"/><circle cx="180" cy="334" r="9" fill="#e58ea3"/>';
+ o+='<path d="M186 338Q200 342 198.5 356" stroke="#b9546f" stroke-width="1.5" fill="none"/><g transform="translate(226 376) rotate(8)"><rect x="-40" y="-24" width="80" height="48" rx="8" fill="#fffdf8" stroke="#e8c9a8"/><circle cx="-30" cy="-16" r="3" fill="none" stroke="#b9546f"/><text x="4" y="-1" text-anchor="middle" font-family="Dancing Script" font-weight="700" font-size="17" fill="#8a4558">chúc chị</text><text x="4" y="17" text-anchor="middle" font-family="Dancing Script" font-weight="700" font-size="16" fill="#8a4558">thi tốt 🍀</text></g>';
+ [[28,64,16],[334,84,14],[18,250,12],[342,262,16],[180,12,14]].forEach(([x,y,s],k)=>o+=`<text class="tw" x="${x}" y="${y}" font-size="${s}" fill="#f4c542" style="animation-delay:${k*.4}s">✦</text>`);
+ return o+'</svg>'}
+const bq=$('#bq'),closeBq=()=>{bq.hidden=true};
+function openBq(){BQ=BQ||buildBQ();$('#bqsvg').innerHTML=BQ;bq.hidden=false;$('#bqx').focus()}
+$('#bqx').onclick=closeBq;bq.onclick=e=>{if(e.target===bq)closeBq()};addEventListener('keydown',e=>{if(e.key==='Escape')closeBq()});
+$('#again').onclick=e=>{if(busy)return;const b=e.currentTarget.getBoundingClientRect();burst(b.left+b.width/2,b.top+b.height/2,openBq)};
+
+/* ---------- ảnh ---------- */
+$$('.ph').forEach((l,i)=>{const inp=l.querySelector('input'),set=u=>{l.style.backgroundImage='url("'+u+'")';l.classList.add('has')};
+ if(PHOTOS[i])set(PHOTOS[i]);inp.onchange=()=>inp.files[0]&&set(URL.createObjectURL(inp.files[0]))});
+
+/* ---------- bùa may mắn ---------- */
+function hearts(x,y){for(let k=0;k<5;k++){const h=document.createElement('span');h.className='heart';h.textContent=pick(['♡','✿','❀','🌸']);
+ h.style.left=x+(rnd()-.5)*70+'px';h.style.top=y+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),1300)}}
+$$('#list input').forEach(c=>c.onchange=e=>{if(c.checked){const b=c.getBoundingClientRect();hearts(b.left+13,b.top)}
+ const n=$$('#list input:checked').length;$('#done').textContent=n===5?'Đủ hết rồi! Chị sẵn sàng rồi đó ♡':''});
+
+/* ---------- hiện dần ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
