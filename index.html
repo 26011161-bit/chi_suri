@@ -7,17 +7,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fbf1e6;--bg2:#fae7e8;--paper:#fffaf2;--ink:#4a3a3d;--mute:#9a7b78;--rose:#d9788d;--rose2:#f6d3da;--deep:#8a4558;--sage:#7f9170;--line:#ecd8d0;--sh:#a1627026;
+:root{--bg:#fff6ee;--bg2:#fdecef;--paper:#fffdf9;--ink:#4a3a3d;--mute:#8c6d6b;--rose:#d9788d;--rose2:#f7d5dc;--deep:#8a4558;--sage:#7f9170;--line:#ecd8d0;--sh:#a1627024;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1c23;--bg2:#33222b;--paper:#3b2a33;--ink:#f6e8ea;--mute:#d0aeb3;--rose:#f09aae;--rose2:#5a3342;--deep:#ffc3d0;--sage:#a9bc98;--line:#553b46;--sh:#0007}}
-:root[data-theme="dark"]{--bg:#2a1c23;--bg2:#33222b;--paper:#3b2a33;--ink:#f6e8ea;--mute:#d0aeb3;--rose:#f09aae;--rose2:#5a3342;--deep:#ffc3d0;--sage:#a9bc98;--line:#553b46;--sh:#0007}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 [hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 'Be Vietnam Pro',sans-serif;overflow-x:hidden}
+body{margin:0;background:linear-gradient(180deg,#fff7f0 0%,#fdeef1 50%,#fff6ee 100%);color:var(--ink);font:400 16px/1.7 'Be Vietnam Pro',sans-serif;overflow-x:hidden;position:relative}
 button{font:inherit;cursor:pointer;border:0}
 .script{font-family:'Dancing Script',cursive;font-weight:700}
+
+/* NỀN HOA LÁ TRANG TRÍ */
+#bg-garden{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.bg-bot{position:absolute;transform-origin:center;animation:bgSway 8s ease-in-out infinite}
+@keyframes bgSway{0%,100%{transform:rotate(var(--rot,0deg)) translateY(0)}50%{transform:rotate(calc(var(--rot,0deg) + 5deg)) translateY(-8px)}}
+#hero,#main,footer{position:relative;z-index:1}
+
 /* HERO */
-.hero{min-height:100svh;display:grid;place-items:center;position:relative;overflow:hidden;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 42%,var(--paper),var(--bg) 75%)}
+.hero{min-height:100svh;display:grid;place-items:center;position:relative;overflow:hidden;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 42%,rgba(255,253,249,.92),rgba(253,234,239,.65) 75%)}
 .hero h1{font:700 clamp(42px,9vw,68px)/1.1 'Dancing Script',cursive;color:var(--deep);margin:26px 0 8px}
 .hero p{font:italic 500 19px 'Cormorant Garamond',serif;color:var(--mute);margin:0}
 .hint{margin-top:26px!important;font:300 13px 'Be Vietnam Pro',sans-serif!important;animation:blink 2s ease-in-out infinite}
@@ -36,10 +41,12 @@ button{font:inherit;cursor:pointer;border:0}
 .fl{position:absolute;pointer-events:none;opacity:.75;animation:drift 9s ease-in-out infinite}
 .fl:nth-child(1){left:8%;top:14%;font-size:30px}.fl:nth-child(2){right:9%;top:24%;font-size:24px;animation-delay:-3s}.fl:nth-child(3){left:14%;bottom:15%;font-size:22px;animation-delay:-5s}.fl:nth-child(4){right:12%;bottom:12%;font-size:32px;animation-delay:-2s}
 @keyframes drift{50%{transform:translateY(-16px) rotate(10deg)}}
+
 /* BLOOM OVERLAY */
 #bloom{position:fixed;inset:0;z-index:100}#bloom canvas{display:block}
+
 /* SECTIONS */
-.sec{padding:84px 20px}.sec:nth-of-type(even){background:var(--bg2)}
+.sec{padding:84px 20px}.sec:nth-of-type(even){background:rgba(253,234,239,.62)}
 .in{max-width:900px;margin:auto}
 h2{font:700 clamp(34px,6vw,48px)/1.2 'Dancing Script',cursive;color:var(--deep);text-align:center;margin:0 0 8px}
 .sub{font:italic 500 19px 'Cormorant Garamond',serif;color:var(--mute);text-align:center;margin:0 auto 40px;max-width:480px}
@@ -50,6 +57,7 @@ h2{font:700 clamp(34px,6vw,48px)/1.2 'Dancing Script',cursive;color:var(--deep);
 .ph.has span{display:none}.ph.has{border-style:solid;border-color:var(--paper)}
 .avatar:after{content:'🌸';position:absolute;right:-6px;top:-6px;font-size:34px}
 .chip{display:inline-block;background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:6px 16px;font-size:14px;color:var(--deep);margin-top:6px;box-shadow:0 4px 10px var(--sh)}
+
 /* compliments */
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:26px 26px 26px 6px;padding:28px 22px;text-align:center;box-shadow:0 10px 26px var(--sh);transition:transform .3s}
@@ -57,6 +65,7 @@ h2{font:700 clamp(34px,6vw,48px)/1.2 'Dancing Script',cursive;color:var(--deep);
 .card i{font-style:normal;font-size:46px;display:block}
 .card h3{font:600 24px 'Cormorant Garamond',serif;color:var(--deep);margin:8px 0 6px}
 .card p{margin:0;font-size:14.5px;color:var(--mute)}
+
 /* polaroids */
 .pols{display:flex;flex-wrap:wrap;justify-content:center;gap:34px 28px}
 .pol{margin:0;width:230px;background:#fffdf8;padding:12px 12px 16px;box-shadow:0 12px 28px var(--sh);transform:rotate(var(--r));position:relative;transition:transform .3s;color:#4a3a3d}
@@ -64,6 +73,7 @@ h2{font:700 clamp(34px,6vw,48px)/1.2 'Dancing Script',cursive;color:var(--deep);
 .pol .ph{display:grid;width:100%;aspect-ratio:1;border-radius:2px}
 .pol figcaption{font:700 21px 'Dancing Script',cursive;text-align:center;margin-top:12px;outline:0;color:#8a4558}
 .tape{position:absolute;top:-13px;left:50%;width:84px;height:26px;margin-left:-42px;background:#f4cdd5cc;transform:rotate(-4deg);z-index:2;box-shadow:0 1px 3px #0002}
+
 /* checklist */
 .list{max-width:460px;margin:auto;display:grid;gap:11px}
 .list label{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:13px 18px;cursor:pointer;box-shadow:0 5px 14px var(--sh);transition:.25s;user-select:none}
@@ -73,6 +83,7 @@ h2{font:700 clamp(34px,6vw,48px)/1.2 'Dancing Script',cursive;color:var(--deep);
 @keyframes pop{50%{transform:scale(1.35)}}
 .list input:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
 #done{text-align:center;font:700 26px 'Dancing Script',cursive;color:var(--deep);margin-top:22px;min-height:40px}
+
 /* letter */
 .letter{max-width:580px;margin:auto;background:var(--paper);border:1px solid var(--line);padding:clamp(28px,6vw,54px);box-shadow:0 18px 50px var(--sh);position:relative;border-radius:4px;background-image:repeating-linear-gradient(transparent 0 37px,var(--line) 37px 38px)}
 .letter:before{content:'✿';position:absolute;right:20px;top:12px;color:var(--rose);font-size:24px}
@@ -85,6 +96,8 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
 .heart{position:fixed;z-index:60;pointer-events:none;font-size:22px;animation:up 1.2s ease-out forwards}
 @keyframes up{to{transform:translateY(-90px) scale(1.3);opacity:0}}
 .rv{opacity:0;transform:translateY(18px);transition:.8s}.rv.on{opacity:1;transform:none}
+
+/* BÓ HOA */
 #bq{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:20px;background:#3b1f2acc;backdrop-filter:blur(4px)}
 .bqc{background:var(--paper);border-radius:28px;padding:22px 20px 26px;max-width:400px;width:100%;max-height:100%;overflow:auto;text-align:center;box-shadow:0 20px 60px #0006;position:relative}
 .bqc h3{font:700 32px 'Dancing Script',cursive;color:var(--deep);margin:4px 0 0}
@@ -98,6 +111,7 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
 .peek{animation:peek .7s cubic-bezier(.34,1.56,.64,1) both;animation-delay:var(--d)}
 @keyframes peek{from{transform:translateY(40px);opacity:0}}
 .tw{animation:tw 2s ease-in-out infinite}@keyframes tw{50%{opacity:.2;transform:scale(.6)}}
+
 /* KHUNG HOA XEM ẢNH */
 #pview{position:fixed;inset:0;z-index:95;display:grid;place-items:center;padding:24px;background:#3b1f2acc;backdrop-filter:blur(4px)}
 .pvc{position:relative;background:var(--paper);border:2px solid var(--rose2);border-radius:22px;padding:14px 14px 20px;width:fit-content;max-width:min(86vw,400px);box-shadow:0 22px 60px #0007;text-align:center;animation:bpop .45s cubic-bezier(.34,1.56,.64,1) both}
@@ -105,12 +119,22 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
 #pvcap{font:700 26px 'Dancing Script',cursive;color:var(--deep);margin:14px 8px 0}
 .pv-flowers{position:absolute;inset:0;pointer-events:none;z-index:2}
 #pvx{z-index:5;right:10px;top:10px;background:var(--paper);box-shadow:0 3px 10px #0003}
+
+/* NÚT PHÁT NHẠC GÓC MÀN HÌNH */
+#musicBtn{position:fixed;right:18px;bottom:18px;z-index:85;display:flex;align-items:center;gap:8px;padding:9px 15px 9px 10px;border-radius:30px;background:var(--paper);border:1.5px solid var(--rose2);color:var(--deep);font-size:13px;font-weight:500;box-shadow:0 8px 22px var(--sh);transition:.25s}
+#musicBtn:hover{transform:translateY(-2px);background:var(--rose2)}
+#musicBtn .disc{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--deep));color:#fff;display:grid;place-items:center;font-size:13px;flex:none}
+#musicBtn.playing .disc{animation:spinDisc 4s linear infinite}
+@keyframes spinDisc{to{transform:rotate(360deg)}}
+
 :focus-visible{outline:3px solid var(--rose);outline-offset:3px}
 @media(max-width:680px){.grid{grid-template-columns:1fr;max-width:340px;margin:auto}.sec{padding:66px 18px}.pol{width:210px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<div id="bg-garden" aria-hidden="true"></div>
+
 <section class="hero" id="hero">
  <span class="fl">✿</span><span class="fl">❀</span><span class="fl">♡</span><span class="fl">✿</span>
  <div>
@@ -145,9 +169,9 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
  <section class="sec"><div class="in">
   <h2 class="rv">Góc ảnh nhỏ</h2>
   <div class="pols">
-   <figure class="pol rv" style="--r:-4deg"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Nàng ngốc đây nèe</figcaption></figure>
-   <figure class="pol rv" style="--r:3deg;margin-top:20px"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Những nỗ lực của nàng ngốc</figcaption></figure>
-   <figure class="pol rv" style="--r:-2deg"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Nàng ngốc cũng nên nhớ là nàng cười xinh lắmm</figcaption></figure>
+   <figure class="pol rv" style="--r:-4deg"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Nàng ngốc nèe</figcaption></figure>
+   <figure class="pol rv" style="--r:3deg;margin-top:20px"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Nỗ lực của nàng ngốc</figcaption></figure>
+   <figure class="pol rv" style="--r:-2deg"><span class="tape"></span><div class="ph" role="button" tabindex="0" aria-label="Xem ảnh"><span>＋<br>thêm ảnh</span></div><figcaption contenteditable="true" spellcheck="false">Nàng ngốc cũng nên nhớ là nàng ngốc cười xinh lắm aa</figcaption></figure>
   </div>
  </div></section>
 
@@ -168,7 +192,7 @@ footer{text-align:center;padding:34px 20px 40px;color:var(--mute);font:italic 50
   <h2 class="rv"></h2>
   <p class="sub rv">Vài dòng em muốn chị đọc trước khi đi thii.</p>
   <article class="letter rv">
-   <div class="to" contenteditable="true" spellcheck="false">Dear chị Suri,</div>
+   <div class="to" contenteditable="true" spellcheck="false">Dear chị Hà Lê Phương Nghi,</div>
    <div class="body" contenteditable="true" spellcheck="false">Mới đó mà nhanh ghê em nhớ đâu hôm bữa mới là "thử thách 14 ngày ôn thi CF và IB " thui mà hôm nay chị thi ruiiiii. Em chúc chị hôm nay thi sẽ thật thật tốt, làm đâu được đó, vô thi hong quên. Chị cứ làm hết sức mình ii, còn lại để may mắn lo. Em nhờ cả vườn hoa này giữ hộ chị rồi.
 
 Đôi lời gửi chị là dù cho chị có cảm thấy mình thi được hay hong hãy cứ tự tin lên cho emm, bước ra khỏi phòng thi đừng suy nghĩ về nó nữa mà hãy nhớ rằng chị đã cố gắng hết sức rui chị xứng đáng được tự hào vì bài làm của mình. Bản thân em cũng thế, em vẫn sẽ luôn tự hào về chị. Và được nói chuyện với chị là niềm vinh hạnh thật sự của em.
@@ -182,6 +206,10 @@ Chúc chị thi thật tốttttt nhe❤️</div>
  </div></section>
  <footer>chúc chị thi thật tốt ♡</footer>
 </main>
+
+<button id="musicBtn" type="button" aria-label="Bật hoặc tắt nhạc"><span class="disc">♪</span><span id="musicTxt">Bật nhạc</span></button>
+<audio id="bgm" loop preload="auto"></audio>
+
 <div id="bloom" hidden><canvas></canvas></div>
 <div id="bq" hidden role="dialog" aria-modal="true" aria-label="Bó hoa may mắn"><div class="bqc"><button class="x" id="bqx" aria-label="Đóng">✕</button><h3>Bó hoa may mắn của chị</h3><div id="bqsvg"></div><p>Cẩm chướng và cúc tana cho chị thêm xinh, quả bóng rổ để chị ghi điểm thật caoo, và bé cún với Lion canh cho chị thi thật tốtt ♡</p></div></div>
 <div id="pview" hidden role="dialog" aria-modal="true" aria-label="Xem ảnh"><div class="pvc"><button class="x" id="pvx" aria-label="Đóng">✕</button><div class="pv-flowers" id="pvfl" aria-hidden="true"></div><img id="pvimg" alt="Ảnh của chị"><p id="pvcap"></p></div></div>
@@ -190,6 +218,8 @@ Chúc chị thi thật tốttttt nhe❤️</div>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 /* Muốn ảnh có sẵn: điền đường dẫn vào đây theo thứ tự: [ảnh tròn, ảnh 1, ảnh 2, ảnh 3] */
 const PHOTOS=['avt.jpg', 'chidayne.jpg', 'noluccuachi.jpg', 'anhchicuoi.jpg'];
+/* Muốn dùng bài nhạc riêng: tải file .mp3 lên GitHub và điền tên file (ví dụ 'nhac.mp3'). Nếu chưa có file, web sẽ tự phát giai điệu hộp nhạc có sẵn */
+const MUSIC_URL='nhac.mp3';
 
 /* ---------- vẽ hoa ---------- */
 let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
@@ -214,6 +244,105 @@ function leaf(){const S=160,c=mk(S),x=c.getContext('2d');x.translate(S/2,S/2);x.
 const PAL=[['#b8344f','#e56b86','#f7a9ba'],['#e0627f','#f58fa6','#fcd0da'],['#f2a0b4','#f9c9d4','#fff1f4'],['#f7d8de','#fff0f2','#ffffff'],['#d24a68','#ee86a0','#fbc2cf']];
 const CARN=[...PAL,...PAL].map(carnation),TANA=[tana(),tana(),tana()],LEAF=[leaf(),leaf()];
 const pick=a=>a[Math.floor(rnd()*a.length)];
+
+/* ---------- rải hoa lá nền trang ---------- */
+(function buildBgGarden(){
+ const g=$('#bg-garden');
+ const spots=[
+  [LEAF[0],'left:-22px;top:3%',110,-35,.34,0],
+  [CARN[2],'left:-18px;top:6%',118,15,.32,.6],
+  [TANA[0],'left:58px;top:11%',56,10,.42,1.2],
+  [LEAF[1],'right:-20px;top:4%',108,42,.34,.4],
+  [CARN[1],'right:-16px;top:8%',114,-20,.30,1.1],
+  [TANA[1],'right:62px;top:14%',52,-12,.40,1.8],
+  [LEAF[0],'left:6%;top:32%',84,-48,.24,2.1],
+  [TANA[2],'left:3%;top:36%',54,18,.34,2.7],
+  [CARN[3],'right:4%;top:38%',96,24,.26,1.5],
+  [LEAF[1],'right:8%;top:43%',78,135,.24,2.9],
+  [LEAF[1],'left:-16px;top:60%',102,-25,.30,.8],
+  [CARN[4],'left:2%;top:64%',92,12,.26,1.9],
+  [TANA[0],'left:10%;top:69%',48,-15,.36,3.1],
+  [LEAF[0],'right:-18px;top:66%',105,38,.30,1.3],
+  [TANA[1],'right:5%;top:71%',58,20,.36,2.4],
+  [LEAF[0],'left:-20px;bottom:4%',115,-40,.34,.5],
+  [CARN[1],'left:18px;bottom:-14px',112,20,.30,1.7],
+  [TANA[2],'left:84px;bottom:3%',52,8,.40,2.3],
+  [LEAF[1],'right:-22px;bottom:5%',115,45,.34,.9],
+  [CARN[2],'right:16px;bottom:-12px',116,-18,.30,2.1],
+  [TANA[0],'right:86px;bottom:4%',50,-10,.40,2.8]
+ ];
+ g.innerHTML=spots.map(([c,pos,s,rot,op,del])=>`<img src="${c.toDataURL()}" alt="" class="bg-bot" style="${pos};width:${s}px;height:${s}px;--rot:${rot}deg;opacity:${op};animation-delay:-${del}s">`).join('');
+})();
+
+/* ---------- cơ chế phát nhạc (MP3 hoặc Hộp nhạc tích hợp) ---------- */
+const bgm=$('#bgm'),musicBtn=$('#musicBtn'),musicTxt=$('#musicTxt');
+let musicPlaying=false,userPaused=false,useSynth=!MUSIC_URL;
+let actx=null,synthTimer=null,stepIdx=0;
+if(MUSIC_URL){bgm.src=MUSIC_URL;bgm.volume=0.55;bgm.onerror=()=>{useSynth=true;if(musicPlaying)startSynth()}}
+
+// Giai điệu hộp nhạc dịu êm (F Major) dùng khi chưa có file MP3
+const MELODY=[
+ [659.25,349.23,1],[587.33,0,1],[523.25,440.00,1],[440.00,0,1],[523.25,329.63,2],[0,0,1],
+ [587.33,293.66,1],[523.25,0,1],[440.00,349.23,1],[392.00,0,1],[440.00,261.63,2],[0,0,1],
+ [466.16,233.08,1],[440.00,0,1],[392.00,349.23,1],[440.00,0,1],[523.25,220.00,2],[0,0,1],
+ [440.00,196.00,1],[392.00,0,1],[349.23,261.63,1],[329.63,0,1],[349.23,174.61,2],[0,0,1]
+];
+function playBell(freq,dur,vol){
+ if(!actx||!freq)return;
+ const t=actx.currentTime,o1=actx.createOscillator(),o2=actx.createOscillator(),g=actx.createGain(),f=actx.createBiquadFilter();
+ o1.type='sine';o2.type='triangle';
+ o1.frequency.setValueAtTime(freq,t);o2.frequency.setValueAtTime(freq*2,t);
+ f.type='lowpass';f.frequency.setValueAtTime(1400,t);
+ g.gain.setValueAtTime(0.0001,t);
+ g.gain.linearRampToValueAtTime(vol,t+0.03);
+ g.gain.exponentialRampToValueAtTime(0.0001,t+dur*1.45);
+ o1.connect(f);o2.connect(f);f.connect(g);g.connect(actx.destination);
+ o1.start(t);o2.start(t);o1.stop(t+dur*1.5);o2.stop(t+dur*1.5);
+}
+function startSynth(){
+ if(synthTimer)return;
+ actx=actx||new (window.AudioContext||window.webkitAudioContext)();
+ if(actx.state==='suspended')actx.resume();
+ const tick=()=>{
+  if(!musicPlaying)return;
+  const [m,b,len]=MELODY[stepIdx%MELODY.length];
+  stepIdx++;
+  if(m)playBell(m,0.75*len,0.09);
+  if(b)playBell(b,1.2,0.045);
+ };
+ tick();
+ synthTimer=setInterval(tick,520);
+}
+function stopSynth(){
+ clearInterval(synthTimer);synthTimer=null;
+ if(actx&&actx.state==='running')actx.suspend();
+}
+function updateMusicUI(){
+ musicBtn.classList.toggle('playing',musicPlaying);
+ musicTxt.textContent=musicPlaying?'Đang phát ♪':'Bật nhạc';
+}
+function playMusic(){
+ if(musicPlaying)return;
+ musicPlaying=true;updateMusicUI();
+ if(!useSynth&&MUSIC_URL){
+  bgm.play().catch(()=>{useSynth=true;if(musicPlaying)startSynth()});
+ }else{
+  startSynth();
+ }
+}
+function pauseMusic(){
+ musicPlaying=false;updateMusicUI();
+ bgm.pause();stopSynth();
+}
+function autoStartMusic(){
+ if(!musicPlaying&&!userPaused)playMusic();
+}
+musicBtn.onclick=e=>{
+ e.stopPropagation();
+ if(musicPlaying){userPaused=true;pauseMusic()}
+ else{userPaused=false;playMusic()}
+};
+document.addEventListener('pointerdown',e=>{if(!musicBtn.contains(e.target))autoStartMusic()},{once:true});
 
 /* ---------- bung hoa ngập màn hình ---------- */
 const ov=$('#bloom'),cv=ov.firstElementChild,cx=cv.getContext('2d');
@@ -244,11 +373,16 @@ function burst(ox,oy,onCovered){return new Promise(done=>{
 
 /* ---------- mở thư ---------- */
 const env=$('#env');
-function openLetter(){if(busy||env.classList.contains('open'))return;env.classList.add('open');
+function openLetter(){
+ autoStartMusic();
+ if(busy||env.classList.contains('open'))return;
+ env.classList.add('open');
  const b=env.getBoundingClientRect();
- setTimeout(()=>burst(b.left+b.width/2,b.top+b.height/2,()=>{$('#hero').hidden=true;$('#main').hidden=false;scrollTo(0,0)}),520)}
+ setTimeout(()=>burst(b.left+b.width/2,b.top+b.height/2,()=>{$('#hero').hidden=true;$('#main').hidden=false;scrollTo(0,0)}),520)
+}
 env.onclick=openLetter;$('#openBtn').onclick=openLetter;
 env.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}};
+
 /* ---------- bó hoa may mắn ---------- */
 let BQ;
 function buildBQ(){const T=.7;let n=0;const D=()=>(T+n++*.05).toFixed(2);
@@ -275,7 +409,7 @@ function buildBQ(){const T=.7;let n=0;const D=()=>(T+n++*.05).toFixed(2);
 const bq=$('#bq'),closeBq=()=>{bq.hidden=true};
 function openBq(){BQ=BQ||buildBQ();$('#bqsvg').innerHTML=BQ;bq.hidden=false;$('#bqx').focus()}
 $('#bqx').onclick=closeBq;bq.onclick=e=>{if(e.target===bq)closeBq()};addEventListener('keydown',e=>{if(e.key==='Escape')closeBq()});
-$('#again').onclick=e=>{if(busy)return;const b=e.currentTarget.getBoundingClientRect();burst(b.left+b.width/2,b.top+b.height/2,openBq)};
+$('#again').onclick=e=>{autoStartMusic();if(busy)return;const b=e.currentTarget.getBoundingClientRect();burst(b.left+b.width/2,b.top+b.height/2,openBq)};
 
 /* ---------- ảnh & khung hoa xem ảnh ---------- */
 const pv=$('#pview'),pvImg=$('#pvimg'),pvCap=$('#pvcap'),pvFl=$('#pvfl');
